@@ -1,0 +1,89 @@
+{
+  "title": "Rail and Bus Reliability Monitor",
+  "subtitle": "Great Britain rail and England local-bus performance",
+  "limitations": "Rail punctuality is the share of recorded stops arriving early or less than three minutes late. Rail cancellation weights are one for full and half for partial cancellations; some removals before the timetable cut-off are excluded. The bus values refer to non-frequent services and use a window from 1 minute early to 5 minutes 59 seconds late. Each series uses its own geography, period and denominator; do not rank modes against one another or interpret these rates as route-level performance.",
+  "sources": [
+    "https://dataportal.orr.gov.uk/statistics/performance/passenger-rail-performance/",
+    "https://www.gov.uk/government/collections/bus-statistics"
+  ],
+  "expected": 9,
+  "series": [
+    [
+      "Rail stop punctuality",
+      "Great Britain",
+      "%",
+      [
+        [
+          "2025 Q1",
+          85.9,
+          "https://dataportal.orr.gov.uk/media/4pmhex4x/performance-stats-release-jan-mar-2026.pdf#page=1"
+        ],
+        [
+          "2026 Q1",
+          86.4,
+          "https://dataportal.orr.gov.uk/media/4pmhex4x/performance-stats-release-jan-mar-2026.pdf#page=1"
+        ],
+        [
+          "2026 Q2",
+          85,
+          "https://dataportal.orr.gov.uk/statistics/performance/passenger-rail-performance/"
+        ]
+      ]
+    ],
+    [
+      "Weighted rail cancellations",
+      "Great Britain",
+      "%",
+      [
+        [
+          "2025 Q1",
+          3.4,
+          "https://dataportal.orr.gov.uk/media/4pmhex4x/performance-stats-release-jan-mar-2026.pdf#page=1"
+        ],
+        [
+          "2026 Q1",
+          3.2,
+          "https://dataportal.orr.gov.uk/media/4pmhex4x/performance-stats-release-jan-mar-2026.pdf#page=1"
+        ],
+        [
+          "2026 Q2",
+          4.1,
+          "https://dataportal.orr.gov.uk/statistics/performance/passenger-rail-performance/"
+        ]
+      ]
+    ],
+    [
+      "Bus non-frequent on-time",
+      "England",
+      "%",
+      [
+        [
+          "YE Mar 2024",
+          80,
+          "https://www.gov.uk/government/statistics/annual-bus-statistics-year-ending-march-2024/annual-bus-statistics-year-ending-march-2024"
+        ],
+        [
+          "YE Mar 2026",
+          80,
+          "https://www.gov.uk/government/statistics/annual-bus-statistics-year-ending-march-2026/annual-bus-statistics-year-ending-march-2026"
+        ]
+      ]
+    ],
+    [
+      "Bus non-frequent on-time range",
+      "England regions",
+      "percentage-point gap",
+      [
+        [
+          "YE Mar 2026 regional max minus min",
+          11,
+          "https://www.gov.uk/government/statistics/annual-bus-statistics-year-ending-march-2026/annual-bus-statistics-year-ending-march-2026"
+        ]
+      ]
+    ]
+  ],
+  "findings": [
+    "Rail March-quarter punctuality improved by 0.5 percentage points between 2025 and 2026, while weighted cancellations fell by 0.2 points. Do not read the following quarter as the seasonal comparison.",
+    "80% of non-frequent local bus services in England were reported on time for the year ending March 2026; the published regional range was 75% to 86%."
+  ]
+}

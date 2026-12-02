@@ -1,0 +1,10 @@
+measure,geography,unit,period_or_category,value,source
+Rail stop punctuality,Great Britain,%,2025 Q1,85.9,https://dataportal.orr.gov.uk/media/4pmhex4x/performance-stats-release-jan-mar-2026.pdf#page=1
+Rail stop punctuality,Great Britain,%,2026 Q1,86.4,https://dataportal.orr.gov.uk/media/4pmhex4x/performance-stats-release-jan-mar-2026.pdf#page=1
+Rail stop punctuality,Great Britain,%,2026 Q2,85,https://dataportal.orr.gov.uk/statistics/performance/passenger-rail-performance/
+Weighted rail cancellations,Great Britain,%,2025 Q1,3.4,https://dataportal.orr.gov.uk/media/4pmhex4x/performance-stats-release-jan-mar-2026.pdf#page=1
+Weighted rail cancellations,Great Britain,%,2026 Q1,3.2,https://dataportal.orr.gov.uk/media/4pmhex4x/performance-stats-release-jan-mar-2026.pdf#page=1
+Weighted rail cancellations,Great Britain,%,2026 Q2,4.1,https://dataportal.orr.gov.uk/statistics/performance/passenger-rail-performance/
+Bus non-frequent on-time,England,%,YE Mar 2024,80,https://www.gov.uk/government/statistics/annual-bus-statistics-year-ending-march-2024/annual-bus-statistics-year-ending-march-2024
+Bus non-frequent on-time,England,%,YE Mar 2026,80,https://www.gov.uk/government/statistics/annual-bus-statistics-year-ending-march-2026/annual-bus-statistics-year-ending-march-2026
+Bus non-frequent on-time range,England regions,percentage-point gap,YE Mar 2026 regional max minus min,11,https://www.gov.uk/government/statistics/annual-bus-statistics-year-ending-march-2026/annual-bus-statistics-year-ending-march-2026
